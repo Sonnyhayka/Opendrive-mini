@@ -1,18 +1,9 @@
 # OpenDriveMini
 
-OpenDriveMini is a research project for learning end-to-end autonomous driving
-using public driving datasets.
+A project for learning end-to-end self-driving from public driving datasets.
 
-The project will explore:
-
-- Driving data processing
-- Ego trajectory generation
-- Computer vision
-- Imitation learning
-- Temporal driving models
-- Closed-loop simulation
-- World models
+Plan: process driving data, predict the car's path, add camera-based vision, train by imitation, model time, then test in closed-loop simulation and try world models.
 
 ## Status
 
-Early development.
+Just started. There's no code yet, only the project setup (`pyproject.toml`) and an empty `data/` folder for datasets. Anything you put in `data/` stays out of git.
